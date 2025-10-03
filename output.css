@@ -207,17 +207,11 @@
   .left-20 {
     left: calc(var(--spacing) * 20);
   }
-  .m-2 {
-    margin: calc(var(--spacing) * 2);
-  }
   .flex {
     display: flex;
   }
   .h-15 {
     height: calc(var(--spacing) * 15);
-  }
-  .h-16 {
-    height: calc(var(--spacing) * 16);
   }
   .h-50 {
     height: calc(var(--spacing) * 50);
@@ -230,9 +224,6 @@
   }
   .w-15 {
     width: calc(var(--spacing) * 15);
-  }
-  .w-16 {
-    width: calc(var(--spacing) * 16);
   }
   .w-30 {
     width: calc(var(--spacing) * 30);
@@ -353,10 +344,6 @@
   .text-2xl {
     font-size: var(--text-2xl);
     line-height: var(--tw-leading, var(--text-2xl--line-height));
-  }
-  .text-lg {
-    font-size: var(--text-lg);
-    line-height: var(--tw-leading, var(--text-lg--line-height));
   }
   .text-sm {
     font-size: var(--text-sm);
