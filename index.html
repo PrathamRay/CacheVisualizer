@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LRU Caching</title>
+     <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+    <div class="h-screen w-screen bg-teal-700">
+        <div class="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 
+              w-30 min-h-[100px] bg-white/30 backdrop-blur-sm 
+              border-b border-l border-r border-gray-700 
+              rounded-lg shadow-lg p-4 flex items-center justify-center flex-col gap-1.5" id="bucket"></div>
+
+
+        <div class="w-64 h-50 bg-white fixed bottom-6 right-10 border-2 border-zinc-800 flex items-center justify-center rounded flex-col space-y-7 shadow-lg">
+            <div class="flex gap-2">
+                <input id="cacheSize" type="text" placeholder="Capacity of Cache" class="flex-1 px-2 py-1 border rounded text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                <button onclick="getSize()" class="px-2 py-1 bg-blue-600 text-white text-sm rounded hover:bg-blue-700">Set</button>
+            </div>
+           
+            <div class="flex gap-2">
+                <input id="putElement" type="text" placeholder="node,value" class="flex-1 px-2 py-1 border rounded text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                <button onclick="handlePut()" class="px-2 py-1 bg-blue-600 text-white text-sm rounded hover:bg-blue-700">Put</button>
+            </div>
+            <div class="flex gap-2">
+                <input id="getElement" type="text" placeholder="node" class="flex-1 px-2 py-1 border rounded text-sm focus:outline-none focus:ring-2 focus:ring-blue-500" />
+                <button onclick="handleGet()" class="px-2 py-1 bg-blue-600 text-white text-sm rounded hover:bg-blue-700">Get</button>
+            </div>
+        </div>
+</div>
+    <script src="scripts.js"></script>
+</body>
+</html>
