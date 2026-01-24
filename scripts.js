@@ -127,12 +127,14 @@ function renderCache() {
         document.getElementById('bucket').append(wrapper)
     }
 }
+let popupTimeout;
 function showPopup(val){
     const popup=document.getElementById('popup');
+    clearTimeout(popupTimeout);
     popup.textContent=val
     popup.classList.remove('hidden')
 
-    setTimeout(() => {
+    popupTimeout = setTimeout(() => {
         popup.classList.add('hidden')
     }, 2500);
 }
